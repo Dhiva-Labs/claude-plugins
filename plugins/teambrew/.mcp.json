@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "teambrew": {
+      "command": "${user_config.teambrew_program}",
+      "args": ["mcp", "--data-dir", "${user_config.data_dir}"],
+      "env": {
+        "TEAMBREW_TOKEN": "${user_config.teambrew_token}"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "teambrew",
+  "displayName": "Teambrew",
+  "version": "0.3.0-pre.2",
+  "description": "Plan projects, report status and reschedule work in Teambrew from Claude Code.",
+  "author": {
+    "name": "Dhiva Labs",
+    "url": "https://github.com/Dhiva-Labs"
+  },
+  "homepage": "https://github.com/Dhiva-Labs/crewline",
+  "repository": "https://github.com/Dhiva-Labs/crewline",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "project-management",
+    "tasks",
+    "timeline",
+    "planning"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "userConfig": {
+    "teambrew_token": {
+      "type": "string",
+      "title": "Teambrew token",
+      "description": "A stdio token from Teambrew: Settings, Connect Claude, Personal tokens. Kept in Claude Code's credential store.",
+      "sensitive": true,
+      "required": true
+    },
+    "teambrew_program": {
+      "type": "string",
+      "title": "teambrew program",
+      "description": "The teambrew executable. The .deb installs /usr/bin/teambrew; Connect Claude in the app shows the exact path.",
+      "default": "teambrew",
+      "required": true
+    },
+    "data_dir": {
+      "type": "directory",
+      "title": "Teambrew data folder",
+      "description": "Where your Teambrew workspace is kept, usually ~/.local/share/teambrew written out in full. Connect Claude in the app shows it.",
+      "required": true
+    }
+  }
+}

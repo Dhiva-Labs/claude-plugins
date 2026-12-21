@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "teambrew": {
+      "type": "http",
+      "url": "https://teambrew.example.com/mcp"
+    }
+  }
+}
