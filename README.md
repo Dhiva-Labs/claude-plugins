@@ -16,7 +16,7 @@ In Claude Code, run:
 When it asks, enter:
 - **Teambrew program**: the path to the `teambrew` command (on Linux after installing the app: `/usr/bin/teambrew`).
 - **Data folder**: your Teambrew data folder (Linux: `~/.local/share/teambrew`).
-- **Token**: make one in Teambrew under **Settings → Claude → Personal tokens** (choose "Claude Code on this computer").
+- **Token**: make one in Teambrew under **Settings → Claude → Personal tokens** with **New token**.
 
 For a team server instead of the app on your computer, see `plugins/teambrew/mcp-team.example.json`.
 
